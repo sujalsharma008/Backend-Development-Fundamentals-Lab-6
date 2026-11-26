@@ -1,0 +1,7 @@
+Node.js is a powerful runtime built on Chrome's V8 JavaScript engine.
+
+It allows developers to build scalable network applications using JavaScript on the server
+side.
+
+Some key features of Node.js include asynchronous programming,event-driven
+architecture,and a vast package ecosystem through npm (Node Package Manager).
